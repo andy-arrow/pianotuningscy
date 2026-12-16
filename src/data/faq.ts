@@ -71,7 +71,7 @@ export const faqs: Faq[] = [
     topics: ['general', 'piano-evaluation', 'piano-restoration'],
     q: {
       en: 'Can a piano be tuned after 20 years? Is it worth saving?',
-      el: 'Το πιάνο μου έχει 20 χρόνια να κουρδιστεί. Αξίζει να σωθεί;',
+      el: 'Μπορεί να κουρδιστεί ένα πιάνο μετά από 20 χρόνια; Αξίζει να σωθεί;',
     },
     a: {
       en: 'Usually, yes — and more often than owners expect. Years without tuning do not, by themselves, ruin a piano. What matters is whether the pinblock still holds the tuning pins, whether the soundboard and bridges are sound, and whether the action can be regulated or needs rebuilding. Those are things that have to be seen, not guessed at. An evaluation costs €30 and will tell you honestly whether to restore it, tune it, or let it go.',

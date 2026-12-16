@@ -33,7 +33,7 @@ export const testimonials: Testimonial[] = [
     authorEl: 'Jared',
     quote: {
       en: 'I feel so blessed to have met Kleanthis and that he is here in Cyprus. He uncrated and set up my two precious pianos on their arrival to Cyprus and I felt so at ease to be in such professional and competent hands. Kleanthis is clearly passionate about his work, and I trust him completely with any maintenance or repair work for my instruments.',
-      el: 'Νιώθω πολύ τυχερός που γνώρισα τον Κλεάνθη και που βρίσκεται εδώ, στην Κύπρο. Ανέλαβε την αποσυσκευασία και την εγκατάσταση των δύο πολύτιμων πιάνων μου όταν έφτασαν στο νησί. Από την πρώτη στιγμή, ένιωσα απόλυτη σιγουριά ότι τα όργανά μου βρίσκονταν σε επαγγελματικά και έμπειρα χέρια. Ο Κλεάνθης αγαπά πραγματικά τη δουλειά του και τον εμπιστεύομαι απόλυτα για κάθε συντήρηση ή επισκευή των πιάνων μου.',
+      el: 'Νιώθω πολύ τυχερός που γνώρισα τον Κλεάνθη και που βρίσκεται εδώ, στην Κύπρο. Ανέλαβε την αποσυσκευασία και την εγκατάσταση των δύο πολύτιμων πιάνων μου όταν έφτασαν στο νησί. Ένιωσα απόλυτη σιγουριά ότι τα όργανά μου βρίσκονταν σε επαγγελματικά και έμπειρα χέρια. Ο Κλεάνθης αγαπά πραγματικά τη δουλειά του και τον εμπιστεύομαι απόλυτα για κάθε συντήρηση ή επισκευή των πιάνων μου.',
     },
     source: 'legacy-site',
   },
@@ -43,7 +43,7 @@ export const testimonials: Testimonial[] = [
     authorEl: 'Κατερίνα Σαζου',
     quote: {
       en: 'I was so very impressed with the service of Piano Tunings Cy. Kleanthis was professional, punctual, polite and friendly. I highly recommend Piano Tunings Cy.',
-      el: 'Εντυπωσιάστηκα πραγματικά από την εξαιρετική εξυπηρέτηση του Piano Tunings Cy. Ο Κλεάνθης ήταν επαγγελματίας, συνεπής, ευγενικός και φιλικός. Συστήνω ανεπιφύλακτα τις υπηρεσίες του.',
+      el: 'Εντυπωσιάστηκα πραγματικά από την εξυπηρέτηση του Piano Tunings Cy. Ο Κλεάνθης ήταν επαγγελματίας, συνεπής, ευγενικός και φιλικός. Συστήνω ανεπιφύλακτα τις υπηρεσίες του.',
     },
     source: 'legacy-site',
   },
