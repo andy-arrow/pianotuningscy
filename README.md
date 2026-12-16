@@ -16,18 +16,21 @@ npm run check    # type + template diagnostics
 ## Enquiry emails
 
 Every enquiry is stored in Netlify (Forms → `enquiry-booking` / `enquiry-contact`)
-and is emailed to `info@pianotuningscy.com` and Kleanthis's Gmail by up to two
-routes:
+and is emailed to `info@pianotuningscy.com`, Kleanthis's Gmail and the website
+manager's Gmail by up to two routes:
 
 1. **Netlify's own notifications**, from `formresponses@netlify.com`: one to
-   `info@` (since 24 Sept 2026, though it never reached that inbox) and one to
-   Gmail (since 7 Oct 2026).
+   `info@` (since 24 Sept 2026), one to Kleanthis's Gmail (since 7 Oct 2026)
+   and one to the website manager's Gmail (since 16 Dec 2026). A live test on
+   16 Dec 2026 showed all three are sent and accepted within seconds; if one
+   person stops getting them, check that inbox's Spam folder and filters, and
+   never click "unsubscribe" in these emails (that switches the alert off).
 2. **`netlify/functions/submission-created.mjs`**, which sends each verified
    enquiry from the site's own one.com mailbox, through `send.one.com`, to
    `info@`. It is **dormant** until `ONECOM_SMTP_PASSWORD` is added in Netlify →
    Project configuration → Environment variables (optionally `ONECOM_SMTP_USER`
    if a mailbox other than `info@` sends). It also sends to the addresses in
-   `ENQUIRY_ALSO_TO` (set to Kleanthis's Gmail in Netlify, not in this public
+   `ENQUIRY_ALSO_TO` (set to both Gmail addresses in Netlify, not in this public
    repo). Never put any of these in the repo.
 
 - If the mailbox password changes, update the Netlify variable the same day and
